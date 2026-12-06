@@ -1,0 +1,2 @@
+import{v as e}from"./index-C4bU7fUf.js";var t=e=>`wb-heading-${e+1}`;function n(n){return e(n).filter(e=>/^h[1-6]$/.test(e.type)&&e.runs.some(e=>e.text.trim())).map((e,n)=>({id:t(n),level:Number(e.type[1]),text:e.runs.map(e=>e.text).join(``).trim(),block:e}))}function r(e){return n(e).flatMap((e,t)=>[{text:(t?`
+`:``)+`  `.repeat(e.level-1)},{text:e.text,link:`#`+e.id}])}export{n,t as r,r as t};
